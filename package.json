@@ -1,1 +1,0 @@
-{"name":"deep-talkj","version":"1.0.0","private":true,"description":"Private voice rooms for friends","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
